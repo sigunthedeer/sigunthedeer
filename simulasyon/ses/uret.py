@@ -148,6 +148,9 @@ put("efk", t0-.2, fade(supurme(t1-t0+.2, 200, 6500, .5, 1.3)*(tt(t1-t0+.2)/(t1-t
 n = 0; t = t0
 while t < t1: put("efk", t, tik(2100+900*(t-t0)/(t1-t0), .03), .030, R.uniform(-.7, .7), .2); t += max(.028, .22*np.exp(-(t-t0)*1.1))
 put("efk", t1, bum(85, 29, 4), .42, hol=.6); PED(t1, ["G1", "G2", "D3", "Bb3", "F4", "A4"], KU["hop"][0]-t1+.6, 1.15, .55, .3, 1.2); P(t1+.3, "D5", .5); P(en("f4")+.15, "Bb4", .5, .2); P(st("f5")+.45, "A4", .5, -.2)
+d0, d1, d2, d3 = KU["dal"]; L = d1-st("f4")+.15; put("efk", st("f4")-.1, fade(supurme(L, 2600, 260, .5, .8)*(np.sin(np.pi*np.clip(tt(L)/L, 0, 1))**1.2)[:, None], .02, .05), .8, hol=.25); L = d3-d2; put("efk", d2, fade(supurme(L, 240, 5200, .5, 1.2)*(np.sin(np.pi*np.clip(tt(L)/L, 0, 1)**1.6)**1.1)[:, None], .02, .05), .85, hol=.25)
+put("efk", en("f4")-1.35, tik(1700, .06), .10, -.1, .4)
+for i in range(26): put("efk", en("f4")-.70+.03*i+R.uniform(0, .02), tik(1700*(1+.12*(i % 4)), .05), .055, R.uniform(-.9, .9), .35)
 hp = KU["hop"]; PED(hp[0]-.1, ["A1", "E2", "Bb2", "E3"], S1("kup")-hp[0]+.1, .9, .35, .8, .05); L = S1("kup")-hp[0]; put("efk", hp[0], fade(supurme(L, 250, 7000, .45, 1.4)*(tt(L)/L)[:, None]**2, .1, .008), .9, hol=.1)
 for i, t in enumerate(hp): put("efk", t, tik(2700, .05), .075+.03*i/len(hp), .5*np.sin(i*2.1), .3); put("efk", t, tak(190, .1, 1, .3), .07)
 put("efk", S1("kup")-.02, tak(60, .4, 1, .2), .3, hol=.5)
@@ -160,6 +163,7 @@ put("efk", tYuz, bum(62, 26, 5), .52, hol=.7); PED(tYuz, ["D2", "Eb3", "A3", "Bb
 fan = filt(R.standard_normal((N, 2)), 90, 420)+.35*filt(R.standard_normal((N, 2)), 900, 2600)+(.25*np.sin(2*np.pi*117*T))[:, None]; off, cut = OD["off"], en("h3")+.5
 F = seg([(0, 0), (S0("oda")-.3, 0), (S0("oda")+1.4, 1), (off, 1), (off+.10, .12), (off+.9, .02), (cut-.01, .02), (cut, .75), (OD["dead"]-.004, .75), (OD["dead"], 0), (TOT, 0)]); bus["amb"] += (fan*F[:, None]*.010).astype(np.float32)
 PED(S0("oda")+.6, ["D2", "A2", "E3"], off-S0("oda")-.3, .5, .22, 1.5, .4); P(st("h1")+.42, "A3", .6); P(st("h1")+.45, "E4", .45, .2); P(en("h2")+.05, "F4", .4)
+put("efk", st("h1")+.36, tak(95, .4, 1, .7), .34, oda=.6); put("efk", st("h1")+.36, ariza(.08), .05, oda=.4)
 put("efk", off, tak(420, .12, 1, 1.), .20, oda=.7); put("efk", OD["tErr"]-.01, ariza(.13), .11, oda=.5); put("efk", OD["tErr"], bum(60, 30, 2.4), .26, hol=.6)
 def kalp(t, g): put("efk", t, tak(52, .3, 1, .04), .34*g); put("efk", t+.24, tak(46, .3, 1, .03), .22*g)
 t = cut+.3; g = .6
@@ -171,7 +175,7 @@ for t in OD["pieces"]: put("efk", t+.06, tak(R.uniform(65, 110), .4, 1, .9), .30
 put("efk", OD["tLamp"], tak(900, .06, 1, 1.4), .22, -.3, oda=.8); put("efk", OD["tLate"]+.05, tik(1700, .06), .10, oda=.8)
 put("efk", OD["dead"], tak(340, .1, 1, 1.2), .34); put("efk", OD["dead"], bum(58, 30, 1.6), .30)
 a = S0("son")
-for i in range(6): put("efk", a+.45+i*.2, tik(2100, .05), .05, oda=.5)
+for i in range(6): put("efk", a+.45+i*.2, tik(2100, .05), .17, oda=.5)
 PED(a+4.3, ["Bb1", "F2", "D3", "A3", "C4"], 2.1, .7, .35, .5, .7); P(a+4.5, "A4", .5); P(a+4.9, "F4", .4, .2); PED(a+6.0, ["D2", "A2", "F#3", "A3", "E4"], TOT-a-6.0, .9, .4, .4, 1.4); P(a+6.1, "D4", .5); P(a+6.3, "F#4", .5, .2); P(a+6.6, "A4", .45, -.2)
 
 # ---------- seslendirme
