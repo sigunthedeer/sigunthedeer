@@ -1,0 +1,3 @@
+import fs from 'node:fs'; import * as esbuild from 'esbuild';
+const r = await esbuild.build({ entryPoints: ['src/cue.js'], bundle: true, format: 'esm', write: false, loader: { '.json': 'json' } }); const m = await import('data:text/javascript,' + encodeURIComponent(r.outputFiles[0].text));
+for (const k in m.SPAN) console.log(k.padEnd(8), m.SPAN[k].start.toFixed(2), m.SPAN[k].end.toFixed(2), '|', Object.values(m.CUE).filter(c => c.shot === k).map(c => c.id + ' ' + c.start.toFixed(2) + '-' + c.end.toFixed(2)).join('  ')); console.log('toplam', m.TOTAL.toFixed(2), 'kare', Math.round(m.TOTAL * 24));

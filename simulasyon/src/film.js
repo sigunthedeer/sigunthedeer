@@ -1,0 +1,15 @@
+import { SPAN, TOTAL } from './cue.js';
+import sahil from './sahneler/sahil.js';
+import piksel from './sahneler/piksel.js';
+import planck from './sahneler/planck.js';
+import gunes from './sahneler/gunes.js';
+import koni from './sahneler/koni.js';
+import yarik from './sahneler/yarik.js';
+import dag from './sahneler/dag.js';
+import tisort from './sahneler/tisort.js';
+import kup from './sahneler/kup.js';
+import soyma from './sahneler/soyma.js';
+export const FPS = 24;
+const M = { ...sahil, ...piksel, ...planck, ...gunes, ...koni, ...yarik, ...dag, ...tisort, ...kup, ...soyma };
+export const SHOTS = Object.entries(SPAN).filter(([id]) => M[id]).map(([id, s]) => ({ id, ...s, make: M[id] }));
+export { TOTAL };

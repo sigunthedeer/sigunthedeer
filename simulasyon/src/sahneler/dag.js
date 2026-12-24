@@ -1,0 +1,26 @@
+import * as THREE from 'three';
+import { persp, getWorld } from './dunya.js';
+import { V, sm, ADD } from './ortak.js';
+import { SYS_PARS } from '../sys.js';
+import { NTEX } from '../glsl.js';
+import { clamp, ease, easeOut, lerp, prog, smooth } from '../util.js';
+import { SPAN, CUE } from '../cue.js';
+import { type, INK, ACC } from '../overlay.js';
+export default { dag: async eng => {
+  const W = await getWorld(eng), S = SPAN.dag, scene = new THREE.Scene(), cam = persp(38, .5, 60000), n0 = CUE.e2.start - .15, step = .34;
+  const M = V(-.62, .42, -.66).normalize(), sys = { ...W.sys, uMoonDir: { value: M }, uMoonOn: { value: 1 }, uSkyOn: { value: 1 }, uWire: { value: 0 }, uFogOn: { value: 1 }, uConeOn: { value: 0 }, uVoid: { value: 0 } }, u = { ...sys, uNoise: { value: W.noise }, uOct: { value: 0 }, uLit: { value: 0 }, uCam: { value: V(0, 0, 0) } };
+  // Tek satırlık dünya: y = Σ gürültü(x·2ⁿ) / 2ⁿ  (burada sırtlı gürültü)
+  const HG = `uniform float uOct; float ridge(vec2 p){ float v=1.-abs(2.*vnoise(p)-1.); return v*v; }
+    float hgt(vec2 p){ float s=0.,a=1.,w=1.; vec2 q=p/1500.+vec2(3.4,1.7); mat2 m=mat2(.8,.6,-.6,.8); for(int n=0;n<9;n++){ float k=clamp(uOct-float(n),0.,1.); k=k*k*(3.-2.*k); if(k<=0.) break; float r=ridge(q); s+=r*a*w*k; w=clamp(r*1.9,0.,1.)*w; w=max(w,.12); a*=.47; q=m*q*2.; } return s*640.; }`;
+  const NX = 460, NZ = 420, P = [], F = []; for (let j = 0; j <= NZ; j++) { const v = j / NZ, z = 200 - 7600 * Math.pow(v, 1.7), w = 420 + (200 - z) * 1.0; for (let i = 0; i <= NX; i++) P.push((i / NX * 2 - 1) * w, 0, z); } for (let j = 0; j < NZ; j++) for (let i = 0; i < NX; i++) { const a = j * (NX + 1) + i; F.push(a, a + 1, a + NX + 1, a + 1, a + NX + 2, a + NX + 1); }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setIndex(F);
+  const m = new THREE.Mesh(g, sm({ noise: 1, side: THREE.DoubleSide, uniforms: u, vertexShader: `${HG} uniform vec3 uCam; out vec3 w; out vec3 nn; void main(){ vec3 p=position; p.xz+=uCam.xz; float h=hgt(p.xz); nn=vec3(0.,1.,0.); p.y=h; w=p; gl_Position=projectionMatrix*viewMatrix*vec4(p,1.); }`,
+    fragmentShader: `${HG} ${NTEX} ${SYS_PARS} uniform float uLit; in vec3 w,nn; out vec4 o; float L(float x){ float f=fwidth(x); return (1.-smoothstep(.45,1.4,abs(fract(x-.5)-.5)/f))*clamp(1.3-f*2.2,0.,1.); }
+      void main(){ float d=length(w-cameraPosition); vec3 v=(w-cameraPosition)/d; float e=max(1.2,d*.0016), h0=hgt(w.xz); vec3 n=normalize(vec3(h0-hgt(w.xz+vec2(e,0.)),e,h0-hgt(w.xz+vec2(0.,e)))); float snow=smoothstep(.50,.62,n.y+(nt(w.xz*.012)-.5)*.35+(w.y-420.)*.0004); vec3 a=mix(mix(vec3(.030,.030,.034),vec3(.085,.078,.076),nt(vec2(w.y*.10,w.x*.02))),vec3(.62,.66,.74),snow); float nl=max(dot(n,uMoonDir),0.); vec3 c=a*(uMoonCol*nl*2.0+skyGrad(.35)*1.6*(.5+.5*n.y)+vec3(.03,.018,.02)*max(-n.x,0.)); float f=1.-exp(-pow(d*.00036,1.35)); f=max(f,(1.-smoothstep(120.,420.,w.y))*smoothstep(700.,3200.,d)*.9); c=mix(c,hazeCol(normalize(vec3(v.x,.05,v.z)))*1.15,f);
+        float cell=d<700.?10.:d<1900.?40.:80.; float l=max(L(w.x/20.),L(w.z/20.))*exp(-d*.0022)+max(L(w.x/80.),L(w.z/80.))*exp(-d*.0007)*.7; vec3 wi=vec3(.0015,.002,.003)+vec3(.55,.75,.9)*l*.9*(.35+.9*smoothstep(0.,600.,w.y)); o=vec4(mix(wi,c,uLit),1.); }` })); m.frustumCulled = false; scene.add(m);
+  const dome = new THREE.Mesh(new THREE.SphereGeometry(1, 48, 32), sm({ noise: 1, side: THREE.BackSide, depthWrite: false, uniforms: u, vertexShader: 'out vec3 v; void main(){ v=position; gl_Position=(projectionMatrix*mat4(mat3(viewMatrix))*vec4(position,1.)).xyww; }', fragmentShader: `${SYS_PARS} uniform float uLit; in vec3 v; out vec4 o; void main(){ vec3 d=normalize(v); vec3 c=skyBase(d); vec3 q=d*300.,id=floor(q); float h=hash13(id); if(h>.9955){ vec3 f=fract(q)-.5; c+=exp(-dot(f,f)*70.)*.6*pow(hash13(id+7.),3.)*smoothstep(.04,.4,d.y)*skyTex(d).r; } o=vec4(c*uLit,1.); }` })); dome.frustumCulled = false; dome.renderOrder = 5; scene.add(dome);
+  const oct = T => { let s = 0; for (let k = 0; k < 9; k++) s += easeOut(prog(n0 + k * step, n0 + k * step + .3, T), 3); return s; };
+  return { scene, camera: cam, scale: .85, post: t => ({ exposure: 1.3, bloom: .08, fade: Math.max(1 - smooth(S.start, S.start + .2, t), 0) }),
+    update(T) { const k = prog(S.start, S.end, T); u.uOct.value = oct(T); u.uLit.value = smooth(3.6, 8.6, oct(T)); cam.position.set(lerp(-60, 60, k), 860 - 40 * ease(k), lerp(420, 60, k)); cam.lookAt(cam.position.x + 60, 560 + 60 * k, cam.position.z - 900); u.uCam.value.set(0, 0, 420); },
+    draw(c, t) { const a = smooth(CUE.e2.start - .35, CUE.e2.start - .1, t); if (a <= 0) return; const n = Math.min(9, Math.max(0, Math.floor((t - n0) / step) + 1)); c.globalAlpha = a; type(c, { px: 58, w: 520, fam: 'Mono' }); c.textBaseline = 'alphabetic'; c.shadowColor = 'rgba(0,0,0,.7)'; c.shadowBlur = 22; const full = 'y = Σ gürültü(x·2ⁿ) / 2ⁿ', k = Math.floor(prog(CUE.e2.start - .3, CUE.e2.start + .55, t) * full.length); let x = 118; for (const ch of full.slice(0, k)) { c.fillStyle = 'Σⁿ'.includes(ch) ? ACC : INK; c.fillText(ch, x, 190); x += 34.9; } type(c, { px: 38, w: 460, fam: 'Mono' }); c.fillStyle = 'rgba(243,239,230,.8)'; if (n > 0) c.fillText('n = ' + n, 120, 252); c.shadowBlur = 0; } };
+} };

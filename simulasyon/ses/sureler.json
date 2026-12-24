@@ -1,0 +1,1381 @@
+{
+"a1": {
+"text": "Bu adama dikkatle bak.",
+"dur": 1.34,
+"words": [
+[
+"Bu",
+-0.3,
+0.12
+],
+[
+"adama",
+0.12,
+0.44
+],
+[
+"dikkatle",
+0.44,
+0.94
+],
+[
+"bak.",
+0.94,
+1.1
+]
+]
+},
+"a2a": {
+"text": "Denizi görüyor.",
+"dur": 0.928,
+"words": [
+[
+"Denizi",
+-0.3,
+0.34
+],
+[
+"görüyor.",
+0.34,
+0.76
+]
+]
+},
+"a2b": {
+"text": "Rüzgârı duyuyor.",
+"dur": 1.096,
+"words": [
+[
+"Rüzgarı",
+-0.3,
+0.6
+],
+[
+"duyuyor.",
+0.6,
+0.94
+]
+]
+},
+"a2c": {
+"text": "Dün ne yaptığını hatırlıyor.",
+"dur": 1.601,
+"words": [
+[
+"Dün",
+-0.3,
+0.22
+],
+[
+"ne",
+0.22,
+0.34
+],
+[
+"yaptığını",
+0.34,
+0.76
+],
+[
+"hatırlıyor.",
+0.76,
+1.38
+]
+]
+},
+"a3": {
+"text": "Gerçek olduğundan hiç şüphe etmedi.",
+"dur": 2.233,
+"words": [
+[
+"Gerçek",
+-0.3,
+0.36
+],
+[
+"olduğundan",
+0.36,
+1.0
+],
+[
+"hiç",
+1.0,
+1.22
+],
+[
+"şüphe",
+1.22,
+1.6
+],
+[
+"etmedi.",
+1.6,
+1.98
+]
+]
+},
+"a4": {
+"text": "Ona, bir simülasyonun içinde yaşadığını kanıtlayacağım.",
+"dur": 3.647,
+"words": [
+[
+"Ona",
+-0.3,
+0.26
+],
+[
+"bir",
+0.26,
+0.72
+],
+[
+"simülasyonun",
+0.72,
+1.64
+],
+[
+"içinde",
+1.64,
+1.96
+],
+[
+"yaşadığını",
+1.96,
+2.68
+],
+[
+"kanıtlayacağım.",
+2.68,
+3.44
+]
+]
+},
+"a5": {
+"text": "Sonra sıra sana gelecek.",
+"dur": 1.497,
+"words": [
+[
+"Sonra",
+-0.3,
+0.3
+],
+[
+"sıra",
+0.3,
+0.64
+],
+[
+"sana",
+0.64,
+0.86
+],
+[
+"gelecek.",
+0.86,
+1.18
+]
+]
+},
+"b1": {
+"text": "Birinci ipucu: çözünürlük.",
+"dur": 1.703,
+"words": [
+[
+"Birinci",
+-0.3,
+0.38
+],
+[
+"ipucu",
+0.38,
+0.84
+],
+[
+"çözünürlük.",
+0.84,
+1.56
+]
+]
+},
+"b2": {
+"text": "Onun dünyasına yeterince yaklaşırsan, sonunda piksele çarparsın.",
+"dur": 4.457,
+"words": [
+[
+"Onun",
+-0.3,
+0.16
+],
+[
+"dünyasına",
+0.16,
+0.88
+],
+[
+"yeterince",
+0.88,
+1.42
+],
+[
+"yaklaşırsan",
+1.42,
+2.26
+],
+[
+"sonunda",
+2.26,
+3.0
+],
+[
+"piksele",
+3.0,
+3.52
+],
+[
+"çarparsın.",
+3.52,
+4.32
+]
+]
+},
+"b3": {
+"text": "Senin dünyanda da bir sınır var.",
+"dur": 1.953,
+"words": [
+[
+"Senin",
+-0.3,
+0.24
+],
+[
+"dünyanda",
+0.24,
+0.88
+],
+[
+"da",
+0.88,
+1.0
+],
+[
+"bir",
+1.0,
+1.16
+],
+[
+"sınır",
+1.16,
+1.54
+],
+[
+"var.",
+1.54,
+1.72
+]
+]
+},
+"b4": {
+"text": "Planck uzunluğu.",
+"dur": 1.044,
+"words": [
+[
+"Plan",
+-0.3,
+0.24
+],
+[
+"Kuzumluğu",
+0.24,
+0.96
+]
+]
+},
+"b5": {
+"text": "Bundan küçüğünde, bildiğimiz fizik susuyor.",
+"dur": 2.719,
+"words": [
+[
+"Bundan",
+-0.3,
+0.38
+],
+[
+"küçüğünde",
+0.38,
+0.94
+],
+[
+"bildiğimiz",
+0.94,
+1.66
+],
+[
+"fizik",
+1.66,
+2.06
+],
+[
+"susuyor.",
+2.06,
+2.5
+]
+]
+},
+"c1": {
+"text": "İkinci ipucu: hız sınırı.",
+"dur": 1.528,
+"words": [
+[
+"2.",
+-0.3,
+0.16
+],
+[
+"ipucu",
+0.36,
+0.78
+],
+[
+"hız",
+0.78,
+0.98
+],
+[
+"sınırı",
+0.98,
+1.44
+]
+]
+},
+"c2": {
+"text": "Her bilgisayarın bir hız sınırı vardır. Seninkinin adı, ışık.",
+"dur": 4.405,
+"words": [
+[
+"Her",
+-0.3,
+0.2
+],
+[
+"bilgisayarın",
+0.2,
+1.04
+],
+[
+"bir",
+1.04,
+1.22
+],
+[
+"hız",
+1.22,
+1.46
+],
+[
+"sınırı",
+1.46,
+1.88
+],
+[
+"vardır.",
+1.88,
+2.22
+],
+[
+"Seninkinin",
+2.74,
+3.36
+],
+[
+"adı",
+3.36,
+3.82
+],
+[
+"ışık.",
+3.82,
+4.26
+]
+]
+},
+"c3": {
+"text": "Güneş şu an sönse, sekiz dakika boyunca ruhun duymaz.",
+"dur": 3.56,
+"words": [
+[
+"Güneş",
+-0.3,
+0.4
+],
+[
+"şu",
+0.4,
+0.56
+],
+[
+"an",
+0.56,
+0.74
+],
+[
+"sönse",
+0.74,
+1.22
+],
+[
+"sekiz",
+1.22,
+1.76
+],
+[
+"dakika",
+1.76,
+1.94
+],
+[
+"boyunca",
+1.94,
+2.58
+],
+[
+"ruhun",
+2.58,
+2.88
+],
+[
+"duymaz.",
+2.88,
+3.38
+]
+]
+},
+"c4": {
+"text": "Karanlık, hâlâ yükleniyordur.",
+"dur": 1.762,
+"words": [
+[
+"Karanlık",
+-0.3,
+0.52
+],
+[
+"hala",
+0.52,
+0.9
+],
+[
+"yükleniyordur.",
+0.9,
+1.72
+]
+]
+},
+"d1": {
+"text": "Üçüncü ipucu: gözlemci.",
+"dur": 1.859,
+"words": [
+[
+"Üçüncü",
+-0.3,
+0.42
+],
+[
+"ipucu,",
+0.42,
+1.0
+],
+[
+"gözlemci",
+1.08,
+1.68
+]
+]
+},
+"d2": {
+"text": "Adam denize bakıyor. Peki, arkasında ne var?",
+"dur": 3.008,
+"words": [
+[
+"Adam",
+-0.3,
+0.26
+],
+[
+"denize",
+0.26,
+0.68
+],
+[
+"bakıyor.",
+0.68,
+1.22
+],
+[
+"Peki",
+1.54,
+1.7
+],
+[
+"arkasında",
+1.7,
+2.36
+],
+[
+"ne",
+2.36,
+2.58
+],
+[
+"var?",
+2.58,
+2.76
+]
+]
+},
+"d3": {
+"text": "Hiçbir şey.",
+"dur": 0.727,
+"words": [
+[
+"Hiçbir",
+-0.3,
+0.32
+],
+[
+"şey.",
+0.32,
+0.52
+]
+]
+},
+"d4": {
+"text": "Bakılmayan yer çizilmez. Boşuna işlem gücü harcanmaz.",
+"dur": 3.751,
+"words": [
+[
+"Bakılmayan",
+-0.3,
+0.6
+],
+[
+"yer",
+0.6,
+0.74
+],
+[
+"çizilmez.",
+0.74,
+1.4
+],
+[
+"Boşuna",
+1.8,
+2.3
+],
+[
+"işlem",
+2.3,
+2.6
+],
+[
+"gücü",
+2.6,
+2.9
+],
+[
+"harcanmaz.",
+2.9,
+3.46
+]
+]
+},
+"d5": {
+"text": "Şimdi senin dünyan. Elektronları iki yarıktan geçir.",
+"dur": 3.881,
+"words": [
+[
+"Şimdi",
+-0.3,
+0.3
+],
+[
+"senin",
+0.3,
+0.64
+],
+[
+"dünyan,",
+0.64,
+1.48
+],
+[
+"elektronları",
+1.66,
+2.34
+],
+[
+"iki",
+2.34,
+2.66
+],
+[
+"yarıktan",
+2.66,
+3.28
+],
+[
+"geçir.",
+3.28,
+3.74
+]
+]
+},
+"d6": {
+"text": "Kimse ölçmezse, dalga gibi davranırlar.",
+"dur": 2.456,
+"words": [
+[
+"Kimse",
+-0.3,
+0.32
+],
+[
+"ölçmezse",
+0.32,
+0.94
+],
+[
+"dalga",
+0.94,
+1.32
+],
+[
+"gibi",
+1.32,
+1.48
+],
+[
+"davranırlar.",
+1.48,
+2.24
+]
+]
+},
+"d7": {
+"text": "Hangi yarıktan geçtiklerini ölç.",
+"dur": 1.851,
+"words": [
+[
+"Hangi",
+-0.3,
+0.34
+],
+[
+"yarıktan",
+0.34,
+0.74
+],
+[
+"geçtiklerini",
+0.74,
+1.38
+],
+[
+"ölç.",
+1.38,
+1.68
+]
+]
+},
+"d8": {
+"text": "Dalga kaybolur.",
+"dur": 1.147,
+"words": [
+[
+"Dalga",
+-0.3,
+0.36
+],
+[
+"kaybolur.",
+0.36,
+1.02
+]
+]
+},
+"d9": {
+"text": "Sanki evren, sorulmadan cevabı hesaplamıyor.",
+"dur": 2.93,
+"words": [
+[
+"Sanki",
+-0.3,
+0.4
+],
+[
+"evren",
+0.4,
+0.8
+],
+[
+"sorulmadan",
+0.8,
+1.6
+],
+[
+"cevabı",
+1.6,
+2.12
+],
+[
+"hesaplamıyor.",
+2.12,
+2.76
+]
+]
+},
+"e1": {
+"text": "Dördüncü ipucu: kaynak kod.",
+"dur": 1.735,
+"words": [
+[
+"4.",
+-0.3,
+0.18
+],
+[
+"ipucu",
+0.48,
+0.88
+],
+[
+"kaynak",
+0.88,
+1.24
+],
+[
+"kod",
+1.24,
+1.58
+]
+]
+},
+"e2": {
+"text": "Onun dağları, tek satır kod.",
+"dur": 1.726,
+"words": [
+[
+"Onun",
+-0.3,
+0.18
+],
+[
+"dağları",
+0.18,
+0.74
+],
+[
+"tek",
+0.74,
+0.98
+],
+[
+"satır",
+0.98,
+1.34
+],
+[
+"kod.",
+1.34,
+1.6
+]
+]
+},
+"e3": {
+"text": "Senin evreninde, bilinen bütün fizik,",
+"dur": 2.467,
+"words": [
+[
+"Senin",
+-0.3,
+0.26
+],
+[
+"evreninde",
+0.26,
+0.98
+],
+[
+"bilinen",
+0.98,
+1.48
+],
+[
+"bütün",
+1.48,
+1.78
+],
+[
+"fizik",
+1.78,
+2.32
+]
+]
+},
+"e4": {
+"text": "bir tişörte sığıyor.",
+"dur": 1.349,
+"words": [
+[
+"Bir",
+-0.3,
+0.18
+],
+[
+"tişörtte",
+0.18,
+0.76
+],
+[
+"sığıyor.",
+0.76,
+1.18
+]
+]
+},
+"f1": {
+"text": "Şimdi hesap yapalım.",
+"dur": 1.395,
+"words": [
+[
+"Şimdi",
+-0.3,
+0.24
+],
+[
+"hesap",
+0.24,
+0.78
+],
+[
+"yapalım.",
+0.78,
+1.18
+]
+]
+},
+"f2": {
+"text": "Bir uygarlık böyle bir dünya kurabiliyorsa, bir tane kurmaz.",
+"dur": 4.0,
+"words": [
+[
+"Bir",
+-0.3,
+0.14
+],
+[
+"uygarlık",
+0.14,
+0.7
+],
+[
+"böyle",
+0.7,
+0.94
+],
+[
+"bir",
+0.94,
+1.2
+],
+[
+"dünya",
+1.2,
+1.6
+],
+[
+"kurabiliyorsa,",
+1.6,
+2.42
+],
+[
+"bir",
+2.76,
+2.86
+],
+[
+"tane",
+2.86,
+3.18
+],
+[
+"kurmaz.",
+3.18,
+3.68
+]
+]
+},
+"f3": {
+"text": "Milyarlarca kurar.",
+"dur": 1.162,
+"words": [
+[
+"milyarlarca",
+-0.3,
+0.68
+],
+[
+"kurar.",
+0.68,
+1.02
+]
+]
+},
+"f4": {
+"text": "Her birinin içindeki, kendini gerçek sanır.",
+"dur": 2.59,
+"words": [
+[
+"Her",
+-0.3,
+0.16
+],
+[
+"birinin",
+0.16,
+0.54
+],
+[
+"içindeki",
+0.54,
+1.08
+],
+[
+"kendini",
+1.08,
+1.7
+],
+[
+"gerçek",
+1.7,
+1.98
+],
+[
+"sanır.",
+1.98,
+2.48
+]
+]
+},
+"f5": {
+"text": "Bir gerçek. Milyarlarca kopya.",
+"dur": 2.202,
+"words": [
+[
+"Bir",
+-0.3,
+0.12
+],
+[
+"gerçek",
+0.12,
+0.46
+],
+[
+"milyarlarca",
+0.46,
+1.64
+],
+[
+"kopya.",
+1.64,
+2.04
+]
+]
+},
+"f6": {
+"text": "Sence sen hangisindesin?",
+"dur": 1.366,
+"words": [
+[
+"Sence",
+-0.3,
+0.34
+],
+[
+"sen",
+0.34,
+0.5
+],
+[
+"hangisindesin?",
+0.5,
+1.18
+]
+]
+},
+"g1": {
+"text": "Adama söz vermiştim. İşte kanıt.",
+"dur": 2.357,
+"words": [
+[
+"Adama",
+-0.3,
+0.34
+],
+[
+"söz",
+0.34,
+0.52
+],
+[
+"vermiştim.",
+0.52,
+1.18
+],
+[
+"İşte",
+1.5,
+1.72
+],
+[
+"kanıt.",
+1.72,
+2.16
+]
+]
+},
+"g2": {
+"text": "Deniz yok.",
+"dur": 0.762,
+"words": [
+[
+"Deniz",
+-0.3,
+0.32
+],
+[
+"yok.",
+0.32,
+0.48
+]
+]
+},
+"g3": {
+"text": "Ay yok.",
+"dur": 0.702,
+"words": [
+[
+"Ay",
+-0.3,
+0.22
+],
+[
+"yok.",
+0.22,
+0.42
+]
+]
+},
+"g4": {
+"text": "Rüzgâr yok.",
+"dur": 0.874,
+"words": [
+[
+"Rüzgar",
+-0.3,
+0.46
+],
+[
+"yok.",
+0.46,
+0.66
+]
+]
+},
+"g5": {
+"text": "Bu ses de, bir insana ait değil.",
+"dur": 1.839,
+"words": [
+[
+"Bu",
+-0.3,
+0.1
+],
+[
+"ses",
+0.1,
+0.3
+],
+[
+"de",
+0.3,
+0.52
+],
+[
+"bir",
+0.52,
+0.68
+],
+[
+"insana",
+0.68,
+1.14
+],
+[
+"ait",
+1.14,
+1.42
+],
+[
+"değil.",
+1.42,
+1.66
+]
+]
+},
+"g6": {
+"text": "Yüzünü hiç görmedin, fark ettin mi?",
+"dur": 1.959,
+"words": [
+[
+"Yüzünü",
+-0.3,
+0.34
+],
+[
+"hiç",
+0.34,
+0.5
+],
+[
+"görmedin",
+0.5,
+1.04
+],
+[
+"fark",
+1.04,
+1.22
+],
+[
+"ettin",
+1.22,
+1.68
+],
+[
+"mi?",
+1.68,
+1.8
+]
+]
+},
+"g7": {
+"text": "Çünkü yok.",
+"dur": 0.713,
+"words": [
+[
+"Çünkü",
+-0.3,
+0.26
+],
+[
+"yok.",
+0.26,
+0.48
+]
+]
+},
+"g8": {
+"text": "Kimse bakmadı. Kimse çizmedi.",
+"dur": 2.02,
+"words": [
+[
+"Kimse",
+-0.3,
+0.34
+],
+[
+"bakmadı,",
+0.34,
+0.78
+],
+[
+"kimse",
+1.12,
+1.3
+],
+[
+"çizmedi.",
+1.3,
+1.78
+]
+]
+},
+"h1": {
+"text": "Şimdi sıra sende.",
+"dur": 1.155,
+"words": [
+[
+"Şimdi",
+-0.3,
+0.22
+],
+[
+"sıra",
+0.22,
+0.62
+],
+[
+"sende.",
+0.62,
+1.02
+]
+]
+},
+"h2": {
+"text": "Sen de kendi yüzünü, hiç doğrudan görmedin.",
+"dur": 2.809,
+"words": [
+[
+"Sen",
+-0.3,
+0.22
+],
+[
+"de",
+0.22,
+0.44
+],
+[
+"kendi",
+0.44,
+0.68
+],
+[
+"yüzünü",
+0.68,
+1.22
+],
+[
+"hiç",
+1.22,
+1.48
+],
+[
+"doğrudan",
+1.48,
+2.08
+],
+[
+"görmedin.",
+2.08,
+2.68
+]
+]
+},
+"h3": {
+"text": "Sadece aynalarda. Ve ekranlarda.",
+"dur": 2.387,
+"words": [
+[
+"Sadece",
+-0.3,
+0.44
+],
+[
+"aynalarda",
+0.44,
+1.14
+],
+[
+"ve",
+1.14,
+1.5
+],
+[
+"ekranlarda.",
+1.5,
+2.22
+]
+]
+},
+"h4": {
+"text": "Şu an arkanda ne olduğunu da görmüyorsun.",
+"dur": 2.514,
+"words": [
+[
+"Şu",
+-0.3,
+0.22
+],
+[
+"an",
+0.22,
+0.36
+],
+[
+"arkanda",
+0.36,
+0.88
+],
+[
+"ne",
+0.88,
+1.0
+],
+[
+"olduğunu",
+1.0,
+1.32
+],
+[
+"da",
+1.32,
+1.56
+],
+[
+"görmüyorsun.",
+1.56,
+2.24
+]
+]
+},
+"h5": {
+"text": "Dön. Bak.",
+"dur": 0.88,
+"words": [
+[
+"Dön",
+-0.3,
+0.26
+],
+[
+"bak.",
+0.26,
+0.62
+]
+]
+},
+"h6": {
+"text": "Tam zamanında yüklendi.",
+"dur": 1.52,
+"words": [
+[
+"tam",
+-0.3,
+0.18
+],
+[
+"zamanında",
+0.18,
+0.78
+],
+[
+"yüklendi.",
+0.78,
+1.3
+]
+]
+}
+}
