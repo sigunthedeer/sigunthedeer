@@ -37,7 +37,7 @@ export class Engine {
       { t: { value: null }, base: { value: null }, px: { value: new THREE.Vector2() }, k: { value: .7 } });
     this.ov = document.createElement('canvas'); this.ov.width = w; this.ov.height = h; this.ctx = this.ov.getContext('2d');
     this.ovTex = new THREE.CanvasTexture(this.ov); this.ovTex.colorSpace = THREE.NoColorSpace; this.ovTex.premultiplyAlpha = true; this.ovTex.generateMipmaps = false; this.ovTex.minFilter = THREE.LinearFilter;
-    this.defaults = { exposure: 1.3, bloom: .07, halation: .035, vignette: .35, grain: .028, ca: .0004, sat: 1.06, contrast: 1.08, lift: [0, 0, 0], gain: [1, 1, 1], fade: 0, fadeColor: [0, 0, 0], bars: 0, glitch: 0, pixel: 0, overlayMix: 1, sharpen: .25, agx: 1 };
+    this.defaults = { exposure: 1.3, bloom: .07, halation: .035, vignette: .35, grain: .028, ca: .00018, sat: 1.06, contrast: 1.08, lift: [0, 0, 0], gain: [1, 1, 1], fade: 0, fadeColor: [0, 0, 0], bars: 0, glitch: 0, pixel: 0, overlayMix: 1, sharpen: .25, agx: 1 };
     const pu = {}; for (const [k, v] of Object.entries(this.defaults)) pu[k] = { value: Array.isArray(v) ? new THREE.Vector3(...v) : v };
     this.mFinal = mat(`${NOISE}
       uniform sampler2D t, b0, b1, ov; uniform vec2 res; uniform float time, exposure, bloom, halation, vignette, grain, ca, sat, contrast, fade, bars, glitch, pixel, overlayMix, sharpen, agx; uniform vec3 lift, gain, fadeColor;
@@ -84,7 +84,7 @@ export class Engine {
     cam.matrixAutoUpdate = true; cam.matrixWorldAutoUpdate = true;
   }
   frame(shot, t, { samples = 8, shutter = .5, fps = 24 } = {}) {
-    const r = this.renderer, n = Math.max(1, Math.round(samples * (shot.sampleScale || 1))); this.setScale(shot.scale || 1); shot.begin?.(t, this);
+    const r = this.renderer, n = Math.max(1, Math.round(samples * (typeof shot.sampleScale === 'function' ? shot.sampleScale(t) : shot.sampleScale || 1))); this.setScale(shot.scale || 1); shot.begin?.(t, this);
     r.setRenderTarget(this.acc); r.setClearColor(0, 0); r.clear(); r.autoClear = false;
     for (let i = 0; i < n; i++) {
       const s = (i + .5) / n - .5; shot.update(t + s * shutter / fps, i, n); this.sub(shot, shot.camera, i, n);
