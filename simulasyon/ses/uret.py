@@ -185,7 +185,7 @@ for id in C:
     e = np.sqrt(uniform_filter1d(y**2, int(.012*SR))+1e-9); y *= np.minimum(1, (.13/np.maximum(e, 1e-4))**.45)  # hafif sıkıştırma
     if id == "g5":
         n = len(y); k = np.clip((np.arange(n)/n-.38)/.3, 0, 1); M = 16; z = y.copy()
-        for j in range(M): a, b = n*j//M, n*(j+1)//M; q = np.clip((j/M-.38)/.4, 0, 1); z[a:b] = ez(y[a:b]*3, 9-4.6*q, 14000*(1-q)+3400)/3
+        for j in range(M): a, b = n*j//M, n*(j+1)//M; q = np.clip((j/M-.38)/.4, 0, 1); z[a:b] = ez(y[a:b]*3, 9-3.7*q, 14000*(1-q)+4600)/3
         z = filt(z, 120, 6000); y = y*(1-k)+z*k*.95
     i = int(round(st(id)*SR)); n = min(len(y), N-i); vo[i:i+n] += y[:n]
 bus["ses"] += np.stack([vo, vo], 1).astype(np.float32)
