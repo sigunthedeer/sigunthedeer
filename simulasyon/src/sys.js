@@ -5,11 +5,11 @@ export const ACCENT = new THREE.Color(1.0, .16, .02);
 
 export const newSys = () => ({
   uSky: { value: null }, uTime: { value: 0 }, uMoonDir: { value: new THREE.Vector3(.16, .2, -1).normalize() }, uMoonCol: { value: new THREE.Color(1.0, .8, .6) }, uMoonOn: { value: 1 }, uSkyOn: { value: 1 }, uFog: { value: .00042 }, uFogOn: { value: 1 },
-  uDry: { value: 0 }, uWire: { value: 0 }, uWireCol: { value: new THREE.Color(.55, .75, .9) }, uCell: { value: .5 }, uVoid: { value: 0 },
+  uDry: { value: 0 }, uDip: { value: 0 }, uWire: { value: 0 }, uWireCol: { value: new THREE.Color(.55, .75, .9) }, uCell: { value: .5 }, uVoid: { value: 0 },
   uConeOn: { value: 0 }, uConeO: { value: new THREE.Vector3() }, uConeA: { value: 0 }, uConeW: { value: .55 }, uConeR: { value: 400 }, uConeCol: { value: ACCENT.clone() },
 });
 export const SYS_PARS = /* glsl */`
-uniform sampler2D uSky; uniform float uTime, uMoonOn, uSkyOn, uFog, uFogOn, uVoid, uDry; uniform vec3 uMoonDir, uMoonCol;
+uniform sampler2D uSky; uniform float uTime, uMoonOn, uSkyOn, uFog, uFogOn, uVoid, uDry, uDip; uniform vec3 uMoonDir, uMoonCol;
 uniform float uConeOn, uConeA, uConeW, uConeR; uniform vec3 uConeO, uConeCol;
 vec4 skyTex(vec3 d){ float u=atan(d.x,-d.z)/(2.*PI)+.5, v=clamp(asin(clamp(d.y,0.,1.))/(.5*PI),0.,1.); return textureLod(uSky, vec2(u,pow(v,.6)),0.); }
 vec3 skyGrad(float y){ y=max(y,0.); vec3 c=mix(vec3(.024,.038,.066),vec3(.098,.058,.068),smoothstep(.0,.085,y)); c=mix(c,vec3(.040,.066,.118),smoothstep(.07,.26,y)); c=mix(c,vec3(.006,.013,.036),smoothstep(.2,.85,y)); return c; }
