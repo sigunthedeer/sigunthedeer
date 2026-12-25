@@ -80,6 +80,7 @@ def shot_room(t):
 POP = [A('b2'), A('b3'), A('b4'), A('b5'), A('b6'), word_at('b7', 'clock'), word_at('b8', 'window')]
 CUT_B1 = B('a8')+3.2                        # hard cut back to how it was
 UC, VC, KD = .5+(1.99-.05)/8.2*(26/36), .5-(1.40-1.32)/8.2*(26/36)*2, 4.2   # where the close plate sits in the wide one
+def g_full(u, v): return u[0] >= .05 and u[-1] <= .95 and v[0] >= .05 and v[-1] <= .95
 def shot_answer(t):
     if t < A('b10')+.9:
         n = sum(t >= p for p in POP)
@@ -88,21 +89,27 @@ def shot_answer(t):
     # one continuous move, from the whole room to where a face should be
     u = smoother((t-A('b10')-.9)/(A('b11')-A('b10')-1.2)); k0, k1 = ZOOM_END, KD*1.04
     k = k0*(k1/k0)**u
-    late = sm(A('b11')-.5, B('b12')+3.6, t); k *= 1+.55*late
+    late = sm(A('b11')-.5, B('b12')+3.6, t); k *= 1+.85*late
     # interpolate the fixed point so that he ends in the middle
     c0 = ZC; w = 1/k; wa, wb = 1/k0, 1/k1; f = (wa-w)/(wa-wb) if w > wb else 1.
-    cx = lerp(c0[0]+(.5-c0[0])*wa, UC, f); cy = lerp(c0[1]+(.5-c0[1])*wa, VC, f)-.052*late
+    cx = lerp(c0[0]+(.5-c0[0])*wa, UC, f); cy = lerp(c0[1]+(.5-c0[1])*wa, VC, f)-.056*late
     lamp = 1-sm(B('b12')+.4, B('b12')+.5, t); buzz = 1
     if B('b12')-.0 < t < B('b12')+.5: buzz = 1-.6*(math.sin(t*90)*math.sin(t*37) > .1)
     lamp *= buzz
     x0, y0 = cx-w/2, cy-w/2
-    near = sm(1.7, 2.5, k)
+    # the close plate covers only the middle of the wide one: lay it in where it exists, with a soft edge
+    X0, Y0, S_ = (x0-(UC-.5/KD))*KD, (y0-(VC-.5/KD))*KD, w*KD
+    gu = X0+S_*(np.arange(W, dtype=np.float32)+.5)/W; gv = Y0+S_*(np.arange(H, dtype=np.float32)+.5)/H; fe = .05
+    edge = lambda g: np.clip(np.minimum(g, 1-g)/fe, 0, 1) if g[0] < fe or g[-1] > 1-fe else np.ones_like(g)
+    if g_full(gu, gv): mask = 1.
+    else: mu, mv = edge(gu), edge(gv); mask = (mv[:, None]*mu[None])[..., None]; mask = mask*mask*(3-2*mask)*sm(1.12, 1.45, k)
     out = 0
-    if near < 1:
-        x = room_mix((1.,)*7)+(plate('s7m')-plate('s7')); out = window(np.maximum(x, 0), x0, y0, w, w)*(1-near)
-    if near > 0:
-        d = plate('door1') if lamp == 1 else lerp(plate('door0'), plate('door1'), lamp)
-        out = out+window(d, (x0-(UC-.5/KD))*KD, (y0-(VC-.5/KD))*KD, w*KD, w*KD)*near
+    if np.ndim(mask):
+        x = room_mix((1.,)*7)+(plate('s7m')-plate('s7')); wide = window(np.maximum(x, 0), x0, y0, w, w)
+        if lamp < 1: wide = lerp(window(plate('s7m_dark'), x0, y0, w, w), wide, lamp)
+        out = wide*(1-mask)
+    d = plate('door1') if lamp == 1 else lerp(plate('door0'), plate('door1'), lamp)
+    out = out+window(d, X0, Y0, S_, S_)*mask
     dim = 1-.42*sm(A('b10')+1, A('b11'), t)
     dim = lerp(1.7, dim, lamp) if lamp < 1 else dim
     x = out*dim*(1+.012*noise1(t, 3, 5)); fade = 1-sm(B('b12')+2.7, B('b12')+3.9, t)
