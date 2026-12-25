@@ -297,7 +297,7 @@ def shot_unmake(t):
     if t < b['go']+1.6:
         x = plate('s0')*(1+.012*noise1(t, 3, 5))
         clay = plate('s0_clay')
-        if t > b['lamp']+.25: clay = clay*np.float32([.22, .30, .44])*.62
+        if t > b['lamp']+.25: clay = plate('s0_clay_dark')*2.2
         if wipe > 0:
             col = np.linspace(0, 1, W, dtype=np.float32)[None, :, None]; m = np.clip((wipe*1.1-col)*60, 0, 1); x = x*(1-m)+clay*m+np.exp(-((wipe*1.1-col)*220)**2)*np.float32([.5, .7, .8])*(wipe < 1.1)
     else: x = np.zeros((H, W, 3), np.float32)
