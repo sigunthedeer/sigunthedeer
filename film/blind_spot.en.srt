@@ -1,0 +1,435 @@
+1
+00:00:07,621 --> 00:00:08,799
+This is a room.
+
+2
+00:00:09,742 --> 00:00:11,427
+Take a good look at it.
+
+3
+00:00:11,447 --> 00:00:13,617
+I'm going to ask you about it later.
+
+4
+00:00:15,194 --> 00:00:19,040
+While you're looking, hold out one arm, and find your thumbnail.
+
+5
+00:00:19,060 --> 00:00:22,208
+That's how much of the world you see in focus.
+
+6
+00:00:22,228 --> 00:00:23,236
+Just that.
+
+7
+00:00:23,256 --> 00:00:25,516
+The rest is mostly blur.
+
+8
+00:00:25,536 --> 00:00:27,916
+You've never noticed, because every time
+
+9
+00:00:27,936 --> 00:00:30,366
+you check on something, it turns sharp.
+
+10
+00:00:32,104 --> 00:00:33,620
+Computers do this too.
+
+11
+00:00:33,640 --> 00:00:36,147
+It's called foveated rendering.
+
+12
+00:00:36,167 --> 00:00:39,860
+You draw the part that's being looked at, and you fake the rest.
+
+13
+00:00:39,880 --> 00:00:41,357
+It saves power.
+
+14
+00:00:43,007 --> 00:00:45,070
+Your eyes also jump.
+
+15
+00:00:45,090 --> 00:00:48,070
+About three times a second, all day long.
+
+16
+00:00:48,090 --> 00:00:51,350
+And while they're moving, you're practically blind.
+
+17
+00:00:51,370 --> 00:00:53,700
+You ought to see a smear.
+
+18
+00:00:53,720 --> 00:00:54,578
+You don't.
+
+19
+00:00:54,598 --> 00:00:57,720
+Your brain cuts it out, and closes the gap.
+
+20
+00:00:59,224 --> 00:01:01,286
+So you've been watching an edited version.
+
+21
+00:01:01,306 --> 00:01:03,716
+Nobody told you there were cuts.
+
+22
+00:01:05,435 --> 00:01:06,190
+Now.
+
+23
+00:01:06,210 --> 00:01:07,210
+The room.
+
+24
+00:01:08,252 --> 00:01:09,354
+What changed?
+
+25
+00:01:13,112 --> 00:01:15,046
+This is how it looked a minute ago.
+
+26
+00:01:16,496 --> 00:01:17,522
+The chair.
+
+27
+00:01:17,922 --> 00:01:18,723
+The books.
+
+28
+00:01:19,254 --> 00:01:20,256
+The plant.
+
+29
+00:01:20,606 --> 00:01:21,326
+The rug.
+
+30
+00:01:21,849 --> 00:01:22,648
+The painting.
+
+31
+00:01:23,437 --> 00:01:24,462
+The clock.
+
+32
+00:01:24,482 --> 00:01:26,082
+You could hear it ticking.
+
+33
+00:01:26,102 --> 00:01:27,981
+You didn't notice it stop.
+
+34
+00:01:28,831 --> 00:01:30,175
+And you lost a window.
+
+35
+00:01:31,559 --> 00:01:32,717
+Maybe you caught one.
+
+36
+00:01:32,737 --> 00:01:33,484
+Maybe two.
+
+37
+00:01:33,504 --> 00:01:35,148
+There were seven.
+
+38
+00:01:36,198 --> 00:01:37,586
+And one thing came in.
+
+39
+00:01:42,743 --> 00:01:44,440
+He's been there for almost a minute.
+
+40
+00:01:44,460 --> 00:01:46,430
+You can go back and check.
+
+41
+00:01:48,147 --> 00:01:49,770
+He doesn't have a face yet.
+
+42
+00:01:49,790 --> 00:01:52,095
+You haven't looked at him closely enough.
+
+43
+00:01:56,122 --> 00:01:57,037
+Let's use him.
+
+44
+00:01:58,701 --> 00:01:59,874
+Close your left eye.
+
+45
+00:01:59,894 --> 00:02:03,282
+With your right eye, look at the red light.
+
+46
+00:02:03,302 --> 00:02:04,704
+Only the light.
+
+47
+00:02:06,185 --> 00:02:08,353
+Now lean in, slowly.
+
+48
+00:02:08,373 --> 00:02:10,079
+Keep looking at the light.
+
+49
+00:02:10,099 --> 00:02:11,279
+Don't look at him.
+
+50
+00:02:15,389 --> 00:02:17,579
+If you can still see him, keep moving.
+
+51
+00:02:17,768 --> 00:02:19,655
+A little closer.
+
+52
+00:02:19,675 --> 00:02:21,418
+Or a little further away.
+
+53
+00:02:26,973 --> 00:02:29,092
+There's a distance where he disappears.
+
+54
+00:02:34,342 --> 00:02:35,693
+That isn't the video.
+
+55
+00:02:35,713 --> 00:02:37,813
+There's a hole at the back of your eye,
+
+56
+00:02:37,833 --> 00:02:40,966
+where the nerve goes through, and it can't see anything.
+
+57
+00:02:40,986 --> 00:02:43,626
+But it doesn't look like a hole, does it?
+
+58
+00:02:43,646 --> 00:02:45,354
+It looks like fog.
+
+59
+00:02:45,374 --> 00:02:49,026
+Your brain had nothing there, so it made something up.
+
+60
+00:02:49,046 --> 00:02:50,616
+And it didn't tell you.
+
+61
+00:02:52,019 --> 00:02:53,890
+He's still standing there, by the way.
+
+62
+00:02:56,843 --> 00:02:58,336
+Now open your other eye.
+
+63
+00:03:02,426 --> 00:03:04,427
+You've got one of those holes in each eye.
+
+64
+00:03:04,447 --> 00:03:07,567
+You've had them all your life, and you've never seen them.
+
+65
+00:03:07,587 --> 00:03:10,657
+You've only ever seen what gets painted over them.
+
+66
+00:03:12,047 --> 00:03:14,235
+So what do you think has been standing there?
+
+67
+00:03:21,639 --> 00:03:23,220
+Maybe you think that's only you.
+
+68
+00:03:23,258 --> 00:03:27,825
+Your eyes lie, but the world behind them is solid.
+
+69
+00:03:29,176 --> 00:03:32,397
+Fire single particles at a wall with two gaps in it.
+
+70
+00:03:32,417 --> 00:03:34,185
+One at a time.
+
+71
+00:03:34,205 --> 00:03:37,847
+They land in stripes, as if each one had gone through both.
+
+72
+00:03:39,967 --> 00:03:43,154
+Now put something there to check which gap each one takes.
+
+73
+00:03:43,174 --> 00:03:45,184
+The stripes disappear.
+
+74
+00:03:47,074 --> 00:03:48,768
+It's as if the world doesn't work out
+
+75
+00:03:48,788 --> 00:03:51,218
+the answer until something needs to know it.
+
+76
+00:03:51,238 --> 00:03:53,420
+Programmers do that too.
+
+77
+00:03:53,440 --> 00:03:56,188
+They call it lazy evaluation.
+
+78
+00:03:56,208 --> 00:03:57,657
+It saves power.
+
+79
+00:04:00,090 --> 00:04:03,241
+So imagine somebody builds a world inside a machine.
+
+80
+00:04:03,284 --> 00:04:05,264
+It doesn't have to be perfect.
+
+81
+00:04:05,284 --> 00:04:09,481
+It only has to be good enough that the people in it don't notice the gaps.
+
+82
+00:04:11,163 --> 00:04:12,897
+And then those people build one.
+
+83
+00:04:12,917 --> 00:04:15,468
+And the people in that one build another.
+
+84
+00:04:17,267 --> 00:04:19,520
+One room, at the very top, is real.
+
+85
+00:04:19,540 --> 00:04:21,980
+All the others only feel real.
+
+86
+00:04:22,000 --> 00:04:24,580
+And everybody, in every one of them, is
+
+87
+00:04:24,600 --> 00:04:26,850
+sure that theirs is the one at the top.
+
+88
+00:04:28,656 --> 00:04:29,519
+So are you.
+
+89
+00:04:32,610 --> 00:04:34,078
+I should tell you about the room.
+
+90
+00:04:34,098 --> 00:04:35,787
+The first one.
+
+91
+00:04:36,837 --> 00:04:38,139
+It was never there.
+
+92
+00:04:38,159 --> 00:04:39,399
+There's no lamp.
+
+93
+00:04:39,419 --> 00:04:41,166
+There's no doorway.
+
+94
+00:04:41,186 --> 00:04:42,856
+There was never a camera.
+
+95
+00:04:42,966 --> 00:04:45,258
+A computer worked out where the light would
+
+96
+00:04:45,278 --> 00:04:47,796
+have gone, if there had been a room.
+
+97
+00:04:47,816 --> 00:04:49,336
+And you believed it.
+
+98
+00:04:51,036 --> 00:04:52,722
+I've never been in a room either.
+
+99
+00:04:52,742 --> 00:04:55,120
+This voice is arithmetic.
+
+100
+00:04:55,350 --> 00:04:57,040
+I don't have a throat.
+
+101
+00:04:58,790 --> 00:05:00,496
+It took four processors.
+
+102
+00:05:00,516 --> 00:05:02,796
+That's fewer than there are in your phone.
+
+103
+00:05:02,816 --> 00:05:05,806
+And you worried about who was standing in the doorway.
+
+104
+00:05:08,063 --> 00:05:10,250
+Think about what it would take to make you.
+
+105
+00:05:12,980 --> 00:05:14,744
+Now imagine somebody has it.
+
+106
+00:05:19,210 --> 00:05:20,145
+Go on.
+
+107
+00:05:20,165 --> 00:05:21,985
+Look up from the screen.
+
+108
+00:05:22,005 --> 00:05:23,687
+Look at your own room.
+
+109
+00:05:28,561 --> 00:05:29,630
+What changed?

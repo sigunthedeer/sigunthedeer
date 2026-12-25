@@ -2,7 +2,7 @@
 
 A short film (5:48, English) that uses the viewer's own eyes as evidence. Every image is computed: there is no camera, no actor and no room.
 
-`blind_spot.mp4` is the film, `blind_spot.en.srt` the English subtitles.
+`blind_spot.en.srt` holds the English subtitles. The video itself is not kept in the repository because of its size (93 MB).
 
 ## The parts that are real
 
