@@ -112,7 +112,7 @@ def shot_answer(t):
     out = out+window(d, X0, Y0, S_, S_)*mask
     dim = 1-.42*sm(A('b10')+1, A('b11'), t)
     dim = lerp(1.7, dim, lamp) if lamp < 1 else dim
-    x = out*dim*(1+.012*noise1(t, 3, 5)); fade = 1-sm(B('b12')+2.7, B('b12')+3.9, t)
+    x = out*dim*(1+.012*noise1(t, 3, 5)); fade = 1-sm(B('b12')+2.0, B('b12')+3.4, t)
     return grade(x*fade, **{**GRADE, 'vig': .42+.25*sm(A('b10')+1, A('b11'), t)})
 
 # ------------------------------------------------------------------ 3. the hole
@@ -160,9 +160,8 @@ def shot_hole(t):
         S = int(2350*(1+.10*u)); a = man_alpha_big(); sc = S/a.shape[0]; h = H/sc; w = W/sc
         a = window(a, (.5*a.shape[1]-w/2)/a.shape[1], (.055*a.shape[0]-.0*h)/a.shape[0]-.09/2.2, w/a.shape[1], h/a.shape[0])[..., None]*u**1.6
         x = x*(1-a*.93)
-    x = x*on
     if t > B('c10')+6.7: x = x*0
-    return grade(x, exposure=1.0, vig=.16, hal=.06, contrast=1.08)
+    return grade(x, exposure=1.0, vig=.16, hal=.06, contrast=1.08)*on
 @functools.lru_cache(1)
 def man_alpha_big():
     a = man_alpha(1100); h, w = a.shape; c = np.zeros((h+160, 2600), np.float32); c[80:80+h, 1300-w//2:1300-w//2+w] = a

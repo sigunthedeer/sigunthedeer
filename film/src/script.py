@@ -2,7 +2,7 @@
 Each line: (id, text, silence after it in seconds). Real durations come from audio/vo/<id>.wav when present."""
 import os, json, wave
 FPS = 24
-WORK = os.environ.get('FILM_WORK', '/tmp/claude-0/s/728822231525/scratchpad')
+WORK = os.environ.get('FILM_WORK') or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'work')
 LINES = [
  # the room
  ('a1', "This is a room.", 1.0),

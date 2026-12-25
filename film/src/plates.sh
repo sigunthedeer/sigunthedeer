@@ -1,5 +1,5 @@
 #!/bin/bash
-cd /tmp/claude-0/s/728822231525/scratchpad; . venv/bin/activate; S=/home/user/sigunthedeer/film/src; mkdir -p hq
+S=$(cd "$(dirname "$0")" && pwd); export FILM_WORK=${FILM_WORK:-$S/../work}; mkdir -p $FILM_WORK/hq; cd $FILM_WORK; [ -f venv/bin/activate ] && . venv/bin/activate
 r(){ [ -f hq/$1.exr ] || { python $S/$2 hq/tmp_$1.exr "${@:3}" >hq/$1.log 2>&1 && mv hq/tmp_$1.exr hq/$1.exr; echo "$(date +%H:%M:%S) $1"; }; }
 R="--samples 80"
 r s0 room.py --state 0 $R
@@ -16,4 +16,5 @@ for l in 0 1 2 3 4 5; do
  r n${l} nested.py --level $l --samples 56; r n${l}m nested.py --level $l --matte
  r n${l}t nested.py --level $l --tight --samples 56; r n${l}tm nested.py --level $l --tight --matte
 done
+python $S/wires.py >hq/wires.log 2>&1
 echo ALL DONE
