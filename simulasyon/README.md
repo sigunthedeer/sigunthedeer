@@ -1,5 +1,7 @@
 # KANIT
 
+**[Filmi izle: kanit.mp4](kanit.mp4)** (1920x1080, 24 kare/sn, sesli)
+
 Üç dakika on iki saniyelik kısa film. Kırmızı atkılı bir adama, bir simülasyonun içinde yaşadığı kanıtlanıyor. Sonra sıra izleyiciye geliyor.
 
 Görüntünün tamamı three.js ile kodla çizildi. Kamera, hazır model, doku ya da video dosyası yok. Müzik, deniz, rüzgâr ve efektler numpy ile hesaplandı.
